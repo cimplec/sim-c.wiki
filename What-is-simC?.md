@@ -6,7 +6,7 @@
 
 <p align="justify"><strong>high-level</strong> - As we know, the syntax of C can be categorized as middle-level, there are few programming constructs in the language and almost everything has to be done by the programmer, though this is a huge benefit of C but at times this can be a hindrance. If on the other hand, C had a high level syntax but at the same time allowing one to go to the low level details then it would have been absolutely delightful, won't it? Well, this is what simC aims to do, it introduces a high-level syntax for C.</p>
 
-<p align="justify"><strong>front end</strong> - If you are from a web development background then this word might mean something completely different (to a front end design of a web application or website), but in this case the front end refers to front end of the compiler which is the syntax that the user is presented with. Front end here simply means syntax.</p>
+<p align="justify"><strong>front end</strong> - If you are from a web development background then this word might mean something completely different (a front end design of a web application or website), but in this case the front end refers to front end of the compiler which is the syntax that the user is presented with. Front end here simply means syntax.</p>
 
 <p align="justify">Let's sum up what we have defined above. In very simple words, simC is a high-level syntax for C, you write code in this high-level syntax and use the simC compiler to convert it to equivalent C code. So, essentially when you write code in simC that gets compiled (or converted) to C code. simC compiler does not run the code at all, it just converts it into equivalent C code, and now you know why I mentioned no runtime before.</p> 
 

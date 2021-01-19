@@ -23,3 +23,8 @@ Let us understand the pipeline, from when you write code in simC till it gets ex
 <p align="center">
     <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/simc-pipeline.png">
 </p>
+
+1) You write code in simC.
+2) Pass the code through simC compiler, this gives you equivalent C code.
+3) Compile the C code using any standard C compiler (GCC, Clang, MSVC).
+4) Run the executable (or binary) generated.

@@ -15,3 +15,9 @@
 <p align="justify">You might wonder at this point, that instead of having to write code in a hypothetical syntax (or front end) you can just write code in a high-level language like Python. You will still get a high-level easy to understand syntax, but what you will miss out is the speed at which your code is executed. Python is an interpreted language and these languages run the code using something called as as interpreter which analyzes users code and then converts it into an internal representation which can then be run using a virtual machine (which is in turn written in a compiled language like C or C++).</p>
 
 <p align="justify">Compiled languages, on the other hand, convert your code into assembly or machine code which is much faster, as it is the lowest level of abstraction in programming and something that the computer actually understands. Thus the code written in compiled languages run much faster than interpreted languages. When you write code in Python, you can iterate faster on your idea but what you miss out on is the speed of execution, which C offers you. Using simC you not only get the high-level syntax but also the runtime execution speed as your simC code gets compiled to C which finally gets converted to assembly or machine code and that is blazing fast.</p>
+
+## Pipeline
+
+Let us understand the pipeline, from when you write code in simC till it gets executed:-
+
+![simC Pipeline](simc-pipeline.png)

@@ -20,4 +20,4 @@
 
 Let us understand the pipeline, from when you write code in simC till it gets executed:-
 
-![simC Pipeline](simc-pipeline.png)
+![simC Pipeline](https://raw.githubusercontent.com/cimplec/sim-c/master/simc-pipeline.png)

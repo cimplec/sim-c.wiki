@@ -1,6 +1,6 @@
 # What is simC?
 
-<p align="justify">"A dynamically typed high-level front end for C" - this is the single line description that you can find in this repository's description. Let's break this down into smaller parts to have an initial idea about the simC compiler:-</p>
+<p align="justify">"A dynamically type high-level front end for C" - this is the single line description that you can find in this repository's description. Let's break this down into smaller parts to have an initial idea about the simC compiler:-</p>
 
 <p align="justify"><strong>dynamically typed</strong> - Dynamic typing refers to the fact that a compiler can assign a type to an identifier (variable, function, structure name) during runtime, and an important step towards dynamic typing is inferring the type of the identifier. In context for simC dynamic typing is synonymous to type inference as there is no runtime (I will get back to this later). So, what this means is simC has the capability of inferring (or finding out) the type of the identifier from the type of value it gets.</p>
 

@@ -8,7 +8,7 @@
 
 <p align="justify"><strong>front end</strong> - If you are from a web development background then this word might mean something completely different (a front end design of a web application or website), but in this case the front end refers to front end of the compiler which is the syntax that the user is presented with. Front end here simply means syntax.</p>
 
-<p align="justify">Let's sum up what we have defined above. In very simple words, simC is a high-level syntax for C, you write code in this high-level syntax and use the simC compiler to convert it to equivalent C code. So, essentially when you write code in simC that gets compiled (or converted) to C code. simC compiler does not run the code at all, it just converts it into equivalent C code, and now you know why I mentioned no runtime before.</p> 
+<p align="justify">Let's sum up what we have defined above. In very simple words, simC is a high-level syntax for C, you write code in this high-level syntax and use the simC compiler to convert it to equivalent C code. So, essentially when you write code in simC that gets compiled (or converted) to C code. simC compiler does not run the code at all, it just converts it into equivalent C code (now you know why I mentioned no runtime before).</p> 
 
 ## Why not use Python then?
 

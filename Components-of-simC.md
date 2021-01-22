@@ -71,4 +71,18 @@ Token('newline', '', '3')
 print(<expr>)
 ```
 
-<p align="justify"></p>
+<p align="justify">The compiler thus checks for a left parantheses followed by an expression and finally a right parantheses for the print statement. Since, we have the correct syntax, the parser won't complain. It then moves on to the second step - grouping tokens into opcodes.</p>
+
+<p align="justify">At this point, you might have an idea of what the opcodes would look like, sinc MAIN is a statement on its own, it gets its own opcode. The newlines are no necessary from this point on, farewell newline tokens :). Print is a single logical statement and thus all the tokens from print till call_end will be grouped together to form the print opcode. Finally,  END_MAIN opcode is generated. Let us look into the opcodes to make sure we guessed them correctly:-</p>
+
+```bash
+user@programmer:~$ simc test.simc opcode
+```
+
+<p align="justify">This generates the following opcodes:-</p>
+
+```python
+OpCode('MAIN', '', '')
+OpCode('print', '"Hello World"', 'None')
+OpCode('END_MAIN', '', '')
+```

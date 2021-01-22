@@ -21,7 +21,7 @@
 Let us understand the pipeline, from when you write code in simC till it gets executed:-
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/simc-pipeline.png">
+    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/simc-pipeline.png">
 </p>
 
 1) You write code in simC.

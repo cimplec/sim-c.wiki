@@ -150,3 +150,9 @@ user@programmer~:$ simc test.simc table_after_parsing
 ```
 
 <p align="justify">We are now just one component away from the end of this long wiki page. Let us understand the type inference engine.</p>
+
+## Type Inference Engine
+
+<p align="justify">The type inference engine is responsible for figuring out the type of identifiers (variables, functions, structures). The way in which types inference is done is out of scope of this wiki page (you will have to go through the codebase to understand this). This figures out the type and updates the type field of corresponding identifier to the symbol table.</p>
+
+<p align="justify">If we take the example above the only type which has to be inferred is the string type of "Hello World" inside print statement. With this we are finally done, you now have enough understanding to go through the codebase.</p>

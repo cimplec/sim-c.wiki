@@ -56,7 +56,7 @@ Token('END_MAIN', '', '3')
 Token('newline', '', '3')
 ```
 
-<p align="justify">These are the tokens generated for the above program. Starting from line 1, which has the main function, we see the MAIN token is generated, this is followed by a newline token which marks the end of line 1. In the second line we have the print statement, and it is broken into 5 tokens - print, left_paren (left parantheses), string ("Hello World" in this case), right_paren (right parantheses) and call_end (you can ignore this for now), at the end there is again a newline token to end this line. Coming to the final line which marks the end to main function there are two tokens - END_MAIN which marks the end of main function and the final newline token of the program. So, this is how the simC compiler will look into the code in the next step (i.e. the parser).</p>
+<p align="justify">These are the tokens generated for the above program. Starting from line 1, which has the main function, we see the MAIN token is generated, this is followed by a newline token which marks the end of line 1. In the second line we have the print statement, and it is broken into 5 tokens - print, left_paren (left parantheses), string ("Hello World" in this case) which  has the integer value 1 (you will have to wait till symbol table to understand the significance of this integer), right_paren (right parantheses) and call_end (you can ignore this for now), at the end there is again a newline token to end this line. Coming to the final line which marks the end to main function there are two tokens - END_MAIN which marks the end of main function and the final newline token of the program. So, this is how the simC compiler will look into the code in the next step (i.e. the parser).</p>
 
 ## Parser
 
@@ -122,3 +122,31 @@ int main() {
 <p align="justify">With this we are done with the core components, but we are not done yet. Let's move to the first helper component - Symbol Table.</p>
 
 ## Symbol Table
+
+<p align="justify">Symbol table is a hash-map (implemented using Python dictionary) which holds information about identifiers and constants in source code. This provides unique id to each entry (this can be thought of as PRIMARY KEY if you are familiar with RDBMS concepts) and holds the value, type and some metadata information which is used during compilation.</p>
+
+<p align="justify">This is created at the beginning and persists throughout the compilation process. The lexical analyzer and the parser are responsible for filling relevant details into it, the compiler just fetches value from this which helps it in compilation.</p>
+
+<p align="justify">Let us look at what the symbol table looks like after lexical analysis:-</p>
+
+```bash
+user@programmer~:$ simc test.simc table_after_lexing
+```
+
+```python
+{1: ['"Hello World"', 'string', 'constant']}
+```
+
+<p align="justify">For this simple example we had only a single string constant which can be seen as the sole entry in the symbol table. The id for this entry is 1 (this is the 1 from the string token, the unique id for the string), it has a value of "Hello World", the type - string, and the metadata field in this case just indicates that this is a constant value.</p>
+
+<p align="justify">For this case the table will remain the same even after parsing, but let's make sure it is:-</p>
+
+```bash
+user@programmer~:$ simc test.simc table_after_parsing
+```
+
+```python
+{1: ['"Hello World"', 'string', 'constant']}
+```
+
+<p align="justify">We are now just one component away from the end of this long wiki page. Let us understand the type inference engine.</p>

@@ -1,2 +1,74 @@
 # Components of simC
 
+<p align="center">
+    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/components.png">
+</p>
+
+<p align="justify">There are three primary and two helper components in simC. The blocks in white represent the core components while the ones in yellow represent the helper components. These helper components are shared by the three core components as can be seen in the figure above.</p>
+
+The primary components are:-
+
+1) Lexical Analyzer
+2) Parser
+3) Compiler
+
+The helper components are:-
+
+1) Symbol Table
+2) Type Inference Engine
+
+<p align="justify">Let us first understand the core components.</p>
+
+## Lexical Analyzer
+
+<p align="justify">Lexical analyzer also known as scanner, tokenizer, or lexer is the first step in compilation of simC code. The lexical analyzer takes in the raw source code and goes over it character by character to identify tokens.</p>
+
+<p align="justify">Before I move any further I believe it is important to know what a token is. Token is the smallest part of a program, it is like the cell of a program. Tokens can be keywords, identifiers, operators, constants, anything which cannot be further broken into a smaller part.</p>
+
+<p align="justify">The lexical analyzer identifies these different types of tokens and returns a list (Python list) of these tokens. These tokens then go to the second core component - parser.</p>
+
+<p align="justify">Before we move on to the parser, it would be better if we take an example to understand lexical analyzer concretely. Let's consider the following snippet of simC code:-</p>
+
+```python
+MAIN
+    print("Hello World")
+END_MAIN
+```
+
+<p align="justify">This is a simple hello world script in simC. Let us use the simC compiler to generate the tokens, it can be done using the following command:-</p>
+
+```bash
+user@programmer~:$ simc test.simc token
+```
+
+<p align="justify">Considering that the file name is test.simc.</p>
+
+```python
+Token('MAIN', '', '1')
+Token('newline', '', '1')
+Token('print', '', '2')
+Token('left_paren', '', '2')
+Token('string', '1', '2')
+Token('right_paren', '', '2')
+Token('call_end', '', '2')
+Token('newline', '', '2')
+Token('END_MAIN', '', '3')
+Token('newline', '', '3')
+```
+
+<p align="justify">These are the tokens generated for the above program. Starting from line 1, which has the main function, we see the MAIN token is generated, this is followed by a newline token which marks the end of line 1. In the second line we have the print statement, and it is broken into 5 tokens - print, left_paren (left parantheses), string ("Hello World" in this case), right_paren (right parantheses) and call_end (you can ignore this for now), at the end there is again a newline token to end this line. Coming to the final line which marks the end to main function there are two tokens - END_MAIN which marks the end of main function and the final newline token of the program. So, this is how the simC compiler will look into the code in the next step (i.e. the parser).</p>
+
+## Parser
+
+<p align="justify">The parser is responsible for two tasks:-</p>
+
+1. Checking the syntax of a particular statement.
+2. Combining these tokens into logical groups called OpCode (Operation Code).
+
+<p align="justify">We will be considering the same code for this stage too. Let's try to understand what might be some syntax checks for this. The only line where it makes sense to check syntax is the print statement. The syntax of simC's print statement is:-</p>
+
+```python
+print(<expr>)
+```
+
+<p align="justify"></p>

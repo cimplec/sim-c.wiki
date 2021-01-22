@@ -60,7 +60,7 @@ Token('newline', '', '3')
 
 ## Parser
 
-<p align="justify">The parser is responsible for two tasks:-</p>
+<p align="justify">The parser takes in as input the list of tokens returned by the lexical analyzer. It is responsible for two tasks:-</p>
 
 1. Checking the syntax of a particular statement.
 2. Combining these tokens into logical groups called OpCode (Operation Code).
@@ -76,7 +76,7 @@ print(<expr>)
 <p align="justify">At this point, you might have an idea of what the opcodes would look like, sinc MAIN is a statement on its own, it gets its own opcode. The newlines are no necessary from this point on, farewell newline tokens :). Print is a single logical statement and thus all the tokens from print till call_end will be grouped together to form the print opcode. Finally,  END_MAIN opcode is generated. Let us look into the opcodes to make sure we guessed them correctly:-</p>
 
 ```bash
-user@programmer:~$ simc test.simc opcode
+user@programmer~:$ simc test.simc opcode
 ```
 
 <p align="justify">This generates the following opcodes:-</p>
@@ -86,3 +86,39 @@ OpCode('MAIN', '', '')
 OpCode('print', '"Hello World"', 'None')
 OpCode('END_MAIN', '', '')
 ```
+
+<p align="justify">These opcodes are put into a list (Python list) and returned back. Now that we are done with the parser let's move on to the final core component - compiler.</p>
+
+## Compiler
+
+<p align="justify">The compiler takes in the opcodes list returned from the parser as input and then performs the following tasks:-</p> 
+
+1. Checks if any C standard library is to be imported based on user's code.
+2. Compiles the opcode into equivalent C code.
+
+<p align="justify">The inclusion of C standard library is fairly straightforward, it loops through the opcodes to checks for statements which will require a standard library after compiling, it also makes sure that a standard library is included only once and isn't repeated. An example of this can be the print statement again, when it gets compiled it becomes printf function which required stdio.h to be included.</p>
+
+<p align="justify">The compiler again goes through the opcodes, this time to convert them into equivalent C code. Let us look at the compiled code for our test.simc file:-</p>
+
+```bash
+user@programmer~:$ simc test.simc
+C code generated at test.c!
+```
+
+<p align="justify">This is the generated C code:-</p>
+
+```c
+#include <stdio.h>
+
+int main() {
+	printf("Hello World");
+
+	return 0;
+}
+```
+
+<p align="justify">The stdio.h standard library gets included for printf, print statement becomes printf function and a return 0 is added explicitly to the compiled code. We can also see that MAIN compied to "int main( ) {" and END_MAIN to "}".</p>
+
+<p align="justify">With this we are done with the core components, but we are not done yet. Let's move to the first helper component - Symbol Table.</p>
+
+## Symbol Table

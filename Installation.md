@@ -6,10 +6,10 @@
 
 1. Install using pip and simC repository's GitHub link:-
 ```bash
-user@programmer~:$ pip install git+https://github.com/cimplec/sim-c
+user@programmer~:$ pip install simc
 ```
 
-<p align="justify">simC will soon be published as a package in pypi.</p>
+<p align="justify">This will install version 0.1 alpha-4</p>
 
 ## As a developer
 

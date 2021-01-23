@@ -29,13 +29,13 @@
 1. The first step is to go through the issue descriptions and make sure you understand them, if you have any doubts then feel free to post a comment in the issue:-
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/issues-1.png">
+    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/issues-1.PNG">
 </p>
 
 2. Once you have gone through the issues and have decided on which issue you want to work on, just comment on the issue that you want to work on it. A maintainer will then assign that issue to you. When you are assigned your username will be reflected in the assignees section of the issue:-
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/issues-2.png">
+    <img src="https://raw.githubusercontent.com/cimplec/sim-c/master/images/issues-2.PNG">
 </p>
 
 <p align="justify"><strong>Note</strong>:- An issue can be assigned to more than one person, there is no set number, we decide the maximum number of people assigned to an issue by considering multiple factors like difficulty, urgency of the issue to name some.</p>

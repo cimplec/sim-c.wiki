@@ -5,3 +5,5 @@
 - <a href="https://github.com/cimplec/sim-c/wiki/Installation">Installation</a>
 - <a href="https://github.com/cimplec/sim-c/wiki/Running-tests">Running tests</a>
 - <a href="https://github.com/cimplec/sim-c/wiki/Contributing">Contributing</a>
+
+<strong><a href="https://github.com/cimplec/sim-c/wiki/GSOC-21">GSoC'21 Projects</a></strong>

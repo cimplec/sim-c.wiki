@@ -25,35 +25,35 @@ Welcome to the projects page for GSoC 2021.
 - <a href="https://github.com/cimplec/text-editor">Web compiler source code</a>
 - <a href="https://simc-editor.herokuapp.com">Hosted web compiler</a>
 
-<p align="justify">This basic web app uses HTML, CSS, JS and jQuery as front end and Flask as backend. This simply takes user's source code from a &lt;textarea&gt; element and this code is passed using an AJAX request to the Flask backend, which runs the simC compiler and compiles the code and returns the C code in the AJAX request as a response.</p>
+<p align="justify">This basic web app uses HTML, CSS, JS and jQuery as front end and Flask as backend. This simply takes the user's source code from a &lt;textarea&gt; element and this code is passed using an AJAX request to the Flask backend, which runs the simC compiler and compiles the code, and returns the C code in the AJAX request as a response.</p>
 
 #### What we are looking for in the new version
 
 1. A better front end (based on Vue.js or React.js - you can choose either technology, whichever you are most comfortable with).
-2. Replace Flask backend to a Node.js backend.
+2. Replace Flask backend with a Node.js backend.
 3. Introduce MongoDB as a database.
-4. Allow users to create account and share their code with one another.
+4. Allow users to create accounts and share their codes with one another.
 5. Save user's code in AWS S3 (URI can be saved in DB), so that he/she can come back to their old code.
-6. Create an admin portal, that shows a simple dashboard of weekly user signup and code compiler. This will also contain information about the current version of simC installed in the web compiler, and option to upgrade to later versions of simC.
+6. Create an admin portal, that shows a simple dashboard of weekly user signup and code compiler. This will also contain information about the current version of simC installed in the web compiler, and the option to upgrade to later versions of simC.
 
-<strong>Note</strong>: You are free to add more ideas to this list if you believe it can increase usability of the web compiler.
+<strong>Note</strong>: You are free to add more ideas to this list if you believe it can increase the usability of the web compiler.
 
 <strong>Mentor</strong>: <a href="https://github.com/dhairyaj">Dhairya Jain</a>
 
 ### 2. simC Optimizer and Garbage Collector
 
-<p align="justify">If you have a high level idea of what simC is (if you don't have, then I would suggest getting to know simC a bit in the <a href="https://github.com/cimplec/sim-c/wiki">wiki</a>), you might be wondering where exactly does an optimizer fit in. simC does not run the user's code, then what might be the use of this optimizer? Is this referring to optimization of simC compiler's code?</p>
+<p align="justify">If you have a high-level idea of what simC is (if you don't have, then I would suggest getting to know simC a bit in the <a href="https://github.com/cimplec/sim-c/wiki">wiki</a>), you might be wondering where exactly does an optimizer fit in. simC does not run the user's code, then what might be the use of this optimizer? Is this referring to the optimization of simC compiler's code?</p>
 
 <p align="justify">Well, this optimizer is for the code generation stage - the compilation to C code. The code that is generated currently is simply what the user writes, and that will run pretty fast as the final code is C code, but we believe that generating more optimized code will result in even faster C code.</p>
 
 #### What optimizations can be done?
 
-1. Eliminating functions, variables, structures which are defined but never used.
+1. Eliminating functions, variables, structures that are defined but never used.
 2. Unrolling loops 
 3. Evaluating constant expressions ahead of compilation.
 4. Making function inline if the number of calls is lower (only one or two calls to the function).
 
-<strong>Note</strong>: You are free to add more ideas to this list if you believe it can potentially speed up resulting C code.
+<strong>Note</strong>: You are free to add more ideas to this list if you believe it can potentially speed up the resulting C code.
 
 #### Resources
 

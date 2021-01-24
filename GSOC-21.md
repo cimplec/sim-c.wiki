@@ -1,4 +1,4 @@
-# GSoC'21
+# GSoC'21 Projects List
 
 Welcome to the projects page for GSoC 2021.
 

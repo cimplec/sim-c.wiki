@@ -20,7 +20,7 @@ Welcome to the projects page for GSoC 2021.
 
 #### Existing solution
 
-<p align="justify">We have a very simple web compiler for simC ready and hosted in <a href="https://heroku.com">Heroku</a>.</p>
+<p align="justify">We have a very simple web compiler for simC ready and hosted in Heroku.</p>
 
 - <a href="https://github.com/cimplec/text-editor">Web compiler source code</a>
 - <a href="https://simc-editor.herokuapp.com">Hosted web compiler</a>
@@ -73,4 +73,4 @@ We would like to reiterate that choosing one out of these two projects is not ma
 2. How does it improve simC?
 3. How do you plan to implement the project?
 4. Tech stack.
-5. Any resource that might help us to understand the intricasies of the project idea.
+5. Any resource that might help us to understand the intricacies of the project idea.

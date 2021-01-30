@@ -38,7 +38,7 @@ Welcome to the projects page for GSoC 2021.
 
 <strong>Note</strong>: You are free to add more ideas to this list if you believe it can increase the usability of the web compiler.
 
-<strong>Mentor</strong>: <a href="https://github.com/dhairyaj">Dhairya Jain</a>
+<strong>Mentors</strong>: <a href="https://github.com/dhairyaj">Dhairya Jain</a>, <a href="https://github.com/Farhad1234">Farhad Bharucha</a>
 
 ### 2. simC Optimizer and Garbage Collector
 
@@ -63,7 +63,7 @@ These are some resources to read more about the code optimization problem in com
 2. <a href="https://www.tutorialspoint.com/compiler_design/compiler_design_code_optimization.htm">TutorialsPoint - Compiler Design - Code Optimization</a>
 3. <a href="https://www.sciencedirect.com/topics/computer-science/code-optimization">Paper - Code Optimization</a>
 
-<strong>Mentor</strong>: <a href="https://github.com/ShashankPandey152">Shashank Pandey</a>
+<strong>Mentors</strong>: <a href="https://github.com/ShashankPandey152">Shashank Pandey</a>, <a href="https://github.com/frankhart2018">Siddhartha Dhar Choudhury</a>
 
 ## Final Words
 

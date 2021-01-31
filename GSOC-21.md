@@ -8,7 +8,7 @@ Welcome to the projects page for GSoC 2021.
 
 1. <a href="https://cimplec/github.io/docs">Official documentation</a>
 2. <a href="https://github.com/cimplec/sim-c/wiki/">simC wiki</a>
-3. <a href="https://discord.gg/XTnxwdNN">Official discord server</a>
+3. <a href="https://discord.gg/qcqhG4hC8Z">Official discord server</a>
 
 ## Projects
 

@@ -23,7 +23,7 @@
 
 ## Project information
 
-<br><br>
+<br>
 
 **Title of project**:
 <br>
